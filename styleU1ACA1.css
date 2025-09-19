@@ -1,0 +1,59 @@
+h1 {
+    color: white;
+}
+
+h2 {
+    color: white;
+
+}
+
+h3 {
+    color: white;
+    margin-top: 20px;
+}
+
+#primerdiv {
+    text-align: left;
+
+}
+
+#segundodiv {
+    text-align: center;
+    margin: 60px;
+    padding: 10px;
+    background-color: #f0f8ffcc;
+    border-radius: 8px;
+}
+
+#tercerdiv {
+    text-align: center;
+    margin: 60px;
+    padding: 10px;
+    background-color: #f0f8ffcc;
+    border-radius: 8px;
+}
+
+.alineacion1 {
+    text-align: justify;
+    margin: 15px;
+}
+
+.contenido_secundario {
+    color: black;
+}
+
+.contenido_terciario {
+    color: #9f3889;
+}
+
+table {
+    border-collapse: collapse;
+    margin: auto;
+
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid black;
+}
